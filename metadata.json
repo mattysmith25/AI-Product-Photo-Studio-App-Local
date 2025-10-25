@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Photo Studio App",
+  "description": "An AI-powered photo editing app to transform your product photos. Upload a photo, select styling options like aspect ratio, lighting, and perspective, and generate professional-grade images using Gemini.",
+  "requestFramePermissions": []
+}
